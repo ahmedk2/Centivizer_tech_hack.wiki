@@ -1,8 +1,8 @@
 Welcome to the Centivizer_tech_hack wiki!
 
-Here is a simple look at how the website looks.
+Here is a simple look at how the web app called Memory Tracker looks.
 
-# This is the home page of the web application called Memory Tracker.
+# This is the home page of the web application Memory Tracker.
 
 ![home page of centivizer web app](https://raw.githubusercontent.com/ahmedk2/Centivizer_tech_hack/1f9e6085d7ca59d33dd77fb9781a27686798f6b5/Picture1.png)
 
@@ -12,6 +12,6 @@ Here is a simple look at how the website looks.
 
 ![generate page of web app](https://raw.githubusercontent.com/ahmedk2/Centivizer_tech_hack/1f9e6085d7ca59d33dd77fb9781a27686798f6b5/Picture2.png)
 
-# This is the second page of the web app called _interact_ where users begin answering various questions based on the information they inputed in the form and the pictures uploaded.
+# This is the second page of the web app called _interact_ where users begin answering various questions based on the information they inputted in the form and the pictures uploaded.
 
 ![third page of web app](https://raw.githubusercontent.com/ahmedk2/Centivizer_tech_hack/1f9e6085d7ca59d33dd77fb9781a27686798f6b5/Picture3.png)
